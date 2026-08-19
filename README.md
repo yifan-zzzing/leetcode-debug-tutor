@@ -30,7 +30,7 @@ leetcode-debug-tutor/
 将仓库克隆到 Codex 的个人 Skills 目录：
 
 ```bash
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/leetcode-debug-tutor.git \
+git clone https://github.com/yifan-zzzing/leetcode-debug-tutor.git \
   "${CODEX_HOME:-$HOME/.codex}/skills/leetcode-debug-tutor"
 ```
 
