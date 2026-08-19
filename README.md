@@ -19,6 +19,10 @@
 leetcode-debug-tutor/
 ├── SKILL.md                         # Skill 的触发条件与完整教学流程
 ├── README.md                        # 安装、使用说明与输出示例
+├── assets/
+│   ├── interactive-debugger-demo.gif       # README 动态预览
+│   ├── interactive-debugger-demo.mp4       # 1080p 完整演示视频
+│   └── interactive-debugger-preview.jpg    # 静态封面
 ├── agents/
 │   └── openai.yaml                 # Codex 中的展示名称与默认提示词
 └── references/
@@ -153,6 +157,14 @@ class Solution:
 - 自定义输入与重新运行
 
 如果当前环境不能生成交互界面，则自动降级为逐步追踪表，不影响核心讲解。
+
+### 实际演示：力扣 217
+
+下面以 `nums = [1, 2, 3, 1]` 为例，展示每次点击“下一步”后，当前代码行、`i`、`num`、`seen` 和判断结果如何变化。最后一次遍历发现 `1` 已存在于集合中，因此返回 `True`。
+
+[![力扣 217 交互式调试器演示](assets/interactive-debugger-demo.gif)](assets/interactive-debugger-demo.mp4)
+
+点击上方动态预览可打开 [1080p MP4 完整演示](assets/interactive-debugger-demo.mp4)。
 
 ## 教学原则
 
