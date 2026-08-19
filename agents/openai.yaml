@@ -1,0 +1,4 @@
+interface:
+  display_name: "LeetCode Debug Tutor"
+  short_description: "逐步推导算法，并用逐行调试和变量追踪讲解每一道力扣题目"
+  default_prompt: "使用 $leetcode-debug-tutor 逐步讲解这道力扣题，并生成可交互的逐行调试演示。"
